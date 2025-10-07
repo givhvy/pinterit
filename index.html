@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pinterest Image Canvas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Pinterest Image Canvas</h1>
+            <div class="info">
+                <span id="imageCount">0 ảnh</span>
+                <button id="clearAll">Xóa tất cả</button>
+            </div>
+        </header>
+
+        <div id="dropZone" class="drop-zone">
+            <div class="drop-message">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="17 8 12 3 7 8"></polyline>
+                    <line x1="12" y1="3" x2="12" y2="15"></line>
+                </svg>
+                <p>Kéo và thả ảnh Pinterest vào đây</p>
+                <p class="sub-text">hoặc click để chọn file</p>
+            </div>
+            <input type="file" id="fileInput" multiple accept="image/*" hidden>
+        </div>
+
+        <div id="canvas" class="canvas"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
